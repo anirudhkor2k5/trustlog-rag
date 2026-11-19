@@ -1,0 +1,7 @@
+{
+ "syslog_year": 2015,
+ "source": "LogHub OpenSSH_2k (logpai/loghub, real sshd logs from server LabSZ); year not present in source lines, assumed",
+ "url": "https://github.com/logpai/loghub/tree/master/OpenSSH",
+ "expected_countries": [],
+ "geo": "DB-IP IP-to-Country Lite (CC BY 4.0), current allocations: approximate for historical logs"
+}

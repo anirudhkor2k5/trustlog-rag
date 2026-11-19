@@ -1,0 +1,14 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "trustlog-core"
+version = "0.1.0"
+description = "Rust integrity core for TrustLog RAG (PyO3 bindings)"
+requires-python = ">=3.10"
+
+[tool.maturin]
+bindings = "pyo3"
+features = ["extension-module"]
+module-name = "trustlog_core"

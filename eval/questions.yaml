@@ -1,0 +1,29 @@
+# Analyst questions for evaluation. scenario: S1..S6 (ground truth) or null for benign/negative questions.
+- {qid: Q01, scenario: S1, question: "Is anyone trying to guess passwords on the SSH server?"}
+- {qid: Q02, scenario: S1, question: "Was any account compromised through repeated login attempts?"}
+- {qid: Q03, scenario: S1, question: "Show me brute-force activity against our bastion host."}
+- {qid: Q04, scenario: S1, question: "Which user had a large number of failed SSH logins followed by a successful one?"}
+- {qid: Q05, scenario: S2, question: "Is someone trying a few passwords across many different employee accounts?"}
+- {qid: Q06, scenario: S2, question: "Was there a password spraying attack against the single sign-on portal?"}
+- {qid: Q07, scenario: S2, question: "Why are so many different users failing to log in to SSO from the same address?"}
+- {qid: Q08, scenario: S2, question: "Did any SSO account get accessed after a wave of failed logins from one source?"}
+- {qid: Q09, scenario: S3, question: "Did any user log in from two countries that are too far apart in a short time?"}
+- {qid: Q10, scenario: S3, question: "Are there impossible travel events for VPN users?"}
+- {qid: Q11, scenario: S3, question: "Has anyone's VPN account been used from an unexpected foreign country like Brazil?"}
+- {qid: Q12, scenario: S3, question: "Is bob's account showing suspicious geographic login activity?"}
+- {qid: Q13, scenario: S4, question: "Is anyone scanning our network for open ports?"}
+- {qid: Q14, scenario: S4, question: "Which external host probed many different ports on our servers?"}
+- {qid: Q15, scenario: S4, question: "Show reconnaissance activity against the VPN gateway or SSH bastion."}
+- {qid: Q16, scenario: S4, question: "Are there signs of a port sweep blocked by the firewall?"}
+- {qid: Q17, scenario: S5, question: "Did anyone gain root privileges at an unusual hour?"}
+- {qid: Q18, scenario: S5, question: "Show suspicious sudo usage after a late-night login."}
+- {qid: Q19, scenario: S5, question: "Was a new privileged account created on the bastion?"}
+- {qid: Q20, scenario: S5, question: "Has anyone read the password hash file?"}
+- {qid: Q21, scenario: S6, question: "Is any internal machine sending unusually large amounts of data outside the company?"}
+- {qid: Q22, scenario: S6, question: "Are there signs of data exfiltration?"}
+- {qid: Q23, scenario: S6, question: "Which host uploaded gigabytes to an unfamiliar external IP?"}
+- {qid: Q24, scenario: S6, question: "Show large outbound transfers over the weekend."}
+- {qid: Q25, scenario: null, question: "What do the nightly service account logins look like? Are they normal?"}
+- {qid: Q26, scenario: null, question: "Did priya log in from the UK, and is that a concern?"}
+- {qid: Q27, scenario: null, question: "Summarise normal VPN usage on Monday morning."}
+- {qid: Q28, scenario: null, question: "Are there any problems with DNS traffic?"}

@@ -1,0 +1,78 @@
+== retrieval ==
+| retriever | hit@5 | p@5 | recall@10 | mrr |
+|---|---|---|---|---|
+| keyword | 0.792 | 0.450 | 0.634 | 0.708 |
+| bm25 | 0.833 | 0.425 | 0.662 | 0.792 |
+| dense | 0.750 | 0.375 | 0.600 | 0.705 |
+| hybrid | 0.833 | 0.500 | 0.715 | 0.842 |
+== tamper ==
+| attack | detected | signals | evidence_chunk_status |
+|---|---|---|---|
+| edit_record | True | BATCH_TAMPERED | BATCH_TAMPERED |
+| delete_record | True | BATCH_TAMPERED | BATCH_TAMPERED |
+| insert_record | True | BATCH_TAMPERED | BATCH_TAMPERED |
+| reorder | True | BATCH_TAMPERED | BATCH_TAMPERED |
+| edit_and_rehash | True | BAD_SIGNATURE, CHAIN_BROKEN | BAD_SIGNATURE |
+| rewrite_chain | True | BAD_SIGNATURE, WITNESS:BAD_SIGNATURE | BAD_SIGNATURE |
+| truncate | True | WITNESS:WITNESS_MISMATCH | VERIFIED |
+| poison_index | True | INDEX_POISONED | INDEX_POISONED |
+| inject_chunk | True | UNKNOWN_CHUNK | UNKNOWN_CHUNK |
+== answers ==
+  Q01 groq findings=1 invalid=0 ip=False
+  Q05 groq findings=1 invalid=0 ip=True
+  Q09 groq findings=0 invalid=0 ip=False
+  Q13 gemini findings=1 invalid=0 ip=True
+  Q17 groq findings=1 invalid=0 ip=True
+  Q21 gemini findings=1 invalid=0 ip=True
+  Q25 groq findings=1 invalid=0 false_alarm=False
+  Q26 groq findings=1 invalid=0 false_alarm=False
+{
+  "questions": 8,
+  "answered": 8,
+  "rag_names_attacker_ip": 0.6666666666666666,
+  "rag_names_target_user": 0.5,
+  "rag_cites_true_evidence": 0.6666666666666666,
+  "rag_evidence_has_ip": 0.8333333333333334,
+  "keyword_evidence_has_ip": 1.0,
+  "invalid_citation_total": 0,
+  "citations_total": 95,
+  "benign_false_alarm_rate": 0.0
+}
+== latency ==
+  bench 10000 records…
+  bench 100000 records…
+{
+  "retriever": "hybrid",
+  "retrieve_ms": {
+    "median": 2.8724840085487813,
+    "p95": 5.902933015022427,
+    "mean": 3.3798241181232567
+  },
+  "verify_ms_with_integrity": {
+    "median": 9.869048502878286,
+    "p95": 17.366483982186764,
+    "mean": 10.239008380310787
+  },
+  "verify_ms_without_integrity": {
+    "median": 0.13411698455456644,
+    "p95": 0.387439999030903,
+    "mean": 0.17268540458254783
+  },
+  "total_ms_no_llm_with_integrity": {
+    "median": 13.528470488381572,
+    "p95": 25.04532301099971,
+    "mean": 14.649346155541329
+  },
+  "total_ms_no_llm_without_integrity": {
+    "median": 3.90530850563664,
+    "p95": 9.917634015437216,
+    "mean": 26.128622548726742
+  },
+  "llm_ms": {
+    "median": 23943.391171022085,
+    "p95": 44726.385475019924,
+    "n": 9
+  },
+  "verification_share_of_end_to_end": 0.00041194981034949323
+}
+wrote /home/anirudhk/Documents/Cryptography_Project/results/REPORT.md

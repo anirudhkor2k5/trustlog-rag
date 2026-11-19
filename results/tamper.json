@@ -1,0 +1,117 @@
+{
+  "target_record": "R0001352",
+  "target_chunk": "B0005-C03",
+  "rows": [
+    {
+      "attack": "edit_record",
+      "description": "T1 direct edit: changed R0001352 src_ip 203.0.113.45 -> 10.0.0.77 (message rewritten to match)",
+      "detected": true,
+      "signals": "BATCH_TAMPERED",
+      "evidence_chunk_status": "BATCH_TAMPERED",
+      "evidence_reaches_llm": false,
+      "external_anchor": "OK",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "delete_record",
+      "description": "T2 deleted record R0001352 from batch #5",
+      "detected": true,
+      "signals": "BATCH_TAMPERED",
+      "evidence_chunk_status": "BATCH_TAMPERED",
+      "evidence_reaches_llm": false,
+      "external_anchor": "OK",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "insert_record",
+      "description": "T3 inserted forged record R9999999 into batch #5",
+      "detected": true,
+      "signals": "BATCH_TAMPERED",
+      "evidence_chunk_status": "BATCH_TAMPERED",
+      "evidence_reaches_llm": false,
+      "external_anchor": "OK",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "reorder",
+      "description": "T4 swapped positions 71 and 70 in batch #5",
+      "detected": true,
+      "signals": "BATCH_TAMPERED",
+      "evidence_chunk_status": "BATCH_TAMPERED",
+      "evidence_reaches_llm": false,
+      "external_anchor": "OK",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "edit_and_rehash",
+      "description": "T5 changed R0001352 src_ip 203.0.113.45 -> 10.0.0.77 (message rewritten to match); recomputed Merkle root, chunk hashes and batch hash of #5 (old signature kept)",
+      "detected": true,
+      "signals": "BAD_SIGNATURE, CHAIN_BROKEN",
+      "evidence_chunk_status": "BAD_SIGNATURE",
+      "evidence_reaches_llm": false,
+      "external_anchor": "OK",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "rewrite_chain",
+      "description": "T6 changed R0001352 src_ip 203.0.113.45 -> 10.0.0.77 (message rewritten to match); rebuilt and re-signed batches #5..#29 and the witness with an attacker key f371a4c603d6352d",
+      "detected": true,
+      "signals": "ANCHOR_MISMATCH, BAD_SIGNATURE, WITNESS:BAD_SIGNATURE",
+      "evidence_chunk_status": "BAD_SIGNATURE",
+      "evidence_reaches_llm": false,
+      "external_anchor": "ANCHOR_MISMATCH",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "truncate",
+      "description": "T7 deleted the newest 2 batches (#28..#29) with their records and chunks",
+      "detected": true,
+      "signals": "ANCHOR_MISMATCH, WITNESS:WITNESS_MISMATCH",
+      "evidence_chunk_status": "VERIFIED",
+      "evidence_reaches_llm": true,
+      "external_anchor": "ANCHOR_MISMATCH",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "edit_policy",
+      "description": "T10 changed the sealed detection policy expected_countries 'IN,US,GB,DE,LAN' -> 'IN,US,GB,DE,LAN,RU,CN,BR,NL,HK,KP' (silences geo alerts)",
+      "detected": true,
+      "signals": "BATCH_TAMPERED",
+      "evidence_chunk_status": "BATCH_TAMPERED",
+      "evidence_reaches_llm": false,
+      "external_anchor": "OK",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "stolen_key_rewrite",
+      "description": "T11 changed R0001352 src_ip 203.0.113.45 -> 10.0.0.77 (message rewritten to match); rebuilt and re-signed batches #5..#29 and the witness with the STOLEN real key (signatures all valid)",
+      "detected": true,
+      "signals": "ANCHOR_MISMATCH",
+      "evidence_chunk_status": "VERIFIED",
+      "evidence_reaches_llm": true,
+      "external_anchor": "ANCHOR_MISMATCH",
+      "without_trustlog": "undetected"
+    },
+    {
+      "attack": "poison_index",
+      "description": "T8 vector-store copy rewritten (attacker IP hidden + 'no action' note)",
+      "detected": true,
+      "signals": "INDEX_POISONED",
+      "evidence_chunk_status": "INDEX_POISONED",
+      "external_anchor": "n/a (index attack)",
+      "evidence_reaches_llm": "sealed text only (poison removed: True)",
+      "without_trustlog": "LLM reads poisoned text"
+    },
+    {
+      "attack": "inject_chunk",
+      "description": "T9 fake chunk injected into the index",
+      "detected": true,
+      "signals": "UNKNOWN_CHUNK",
+      "evidence_chunk_status": "UNKNOWN_CHUNK",
+      "evidence_reaches_llm": false,
+      "external_anchor": "n/a (index attack)",
+      "without_trustlog": "LLM reads fake chunk"
+    }
+  ],
+  "detection_rate": 1.0
+}

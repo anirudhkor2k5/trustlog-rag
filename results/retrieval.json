@@ -1,0 +1,1562 @@
+{
+  "summary": [
+    {
+      "retriever": "keyword",
+      "hit@5": 0.7916666666666666,
+      "p@5": 0.45,
+      "recall@10": 0.6342592592592593,
+      "mrr": 0.7083333333333334
+    },
+    {
+      "retriever": "bm25",
+      "hit@5": 0.8333333333333334,
+      "p@5": 0.43333333333333335,
+      "recall@10": 0.6615740740740741,
+      "mrr": 0.7916666666666666
+    },
+    {
+      "retriever": "dense",
+      "hit@5": 0.8333333333333334,
+      "p@5": 0.3666666666666667,
+      "recall@10": 0.6805555555555556,
+      "mrr": 0.7731481481481481
+    },
+    {
+      "retriever": "hybrid",
+      "hit@5": 0.9583333333333334,
+      "p@5": 0.4666666666666667,
+      "recall@10": 0.6972222222222222,
+      "mrr": 0.8993055555555556
+    },
+    {
+      "retriever": "bm25+qe",
+      "hit@5": 0.9583333333333334,
+      "p@5": 0.425,
+      "recall@10": 0.7013888888888888,
+      "mrr": 0.8506944444444444
+    },
+    {
+      "retriever": "hybrid+qe",
+      "hit@5": 0.9583333333333334,
+      "p@5": 0.4666666666666667,
+      "recall@10": 0.7222222222222222,
+      "mrr": 0.9027777777777778
+    }
+  ],
+  "by_scenario": [
+    {
+      "retriever": "keyword",
+      "scenario": "S1",
+      "hit@5": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "keyword",
+      "scenario": "S2",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "keyword",
+      "scenario": "S3",
+      "hit@5": 1.0,
+      "mrr": 0.6666666666666666
+    },
+    {
+      "retriever": "keyword",
+      "scenario": "S4",
+      "hit@5": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "keyword",
+      "scenario": "S5",
+      "hit@5": 0.5,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "retriever": "keyword",
+      "scenario": "S6",
+      "hit@5": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "bm25",
+      "scenario": "S1",
+      "hit@5": 0.5,
+      "mrr": 0.5416666666666666
+    },
+    {
+      "retriever": "bm25",
+      "scenario": "S2",
+      "hit@5": 1.0,
+      "mrr": 0.875
+    },
+    {
+      "retriever": "bm25",
+      "scenario": "S3",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "bm25",
+      "scenario": "S4",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "bm25",
+      "scenario": "S5",
+      "hit@5": 0.75,
+      "mrr": 0.5833333333333334
+    },
+    {
+      "retriever": "bm25",
+      "scenario": "S6",
+      "hit@5": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "dense",
+      "scenario": "S1",
+      "hit@5": 0.5,
+      "mrr": 0.3611111111111111
+    },
+    {
+      "retriever": "dense",
+      "scenario": "S2",
+      "hit@5": 1.0,
+      "mrr": 0.875
+    },
+    {
+      "retriever": "dense",
+      "scenario": "S3",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "dense",
+      "scenario": "S4",
+      "hit@5": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "dense",
+      "scenario": "S5",
+      "hit@5": 0.75,
+      "mrr": 0.6527777777777778
+    },
+    {
+      "retriever": "dense",
+      "scenario": "S6",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "hybrid",
+      "scenario": "S1",
+      "hit@5": 1.0,
+      "mrr": 0.8333333333333334
+    },
+    {
+      "retriever": "hybrid",
+      "scenario": "S2",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "hybrid",
+      "scenario": "S3",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "hybrid",
+      "scenario": "S4",
+      "hit@5": 1.0,
+      "mrr": 0.8125
+    },
+    {
+      "retriever": "hybrid",
+      "scenario": "S5",
+      "hit@5": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "hybrid",
+      "scenario": "S6",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "bm25+qe",
+      "scenario": "S1",
+      "hit@5": 1.0,
+      "mrr": 0.7083333333333334
+    },
+    {
+      "retriever": "bm25+qe",
+      "scenario": "S2",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "bm25+qe",
+      "scenario": "S3",
+      "hit@5": 1.0,
+      "mrr": 0.8125
+    },
+    {
+      "retriever": "bm25+qe",
+      "scenario": "S4",
+      "hit@5": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "bm25+qe",
+      "scenario": "S5",
+      "hit@5": 1.0,
+      "mrr": 0.8333333333333334
+    },
+    {
+      "retriever": "bm25+qe",
+      "scenario": "S6",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "hybrid+qe",
+      "scenario": "S1",
+      "hit@5": 1.0,
+      "mrr": 0.8333333333333334
+    },
+    {
+      "retriever": "hybrid+qe",
+      "scenario": "S2",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "hybrid+qe",
+      "scenario": "S3",
+      "hit@5": 1.0,
+      "mrr": 0.8333333333333334
+    },
+    {
+      "retriever": "hybrid+qe",
+      "scenario": "S4",
+      "hit@5": 0.75,
+      "mrr": 0.75
+    },
+    {
+      "retriever": "hybrid+qe",
+      "scenario": "S5",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "retriever": "hybrid+qe",
+      "scenario": "S6",
+      "hit@5": 1.0,
+      "mrr": 1.0
+    }
+  ],
+  "per_question": [
+    {
+      "qid": "Q01",
+      "scenario": "S1",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 0.8888888888888888,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q01",
+      "scenario": "S1",
+      "retriever": "bm25",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q01",
+      "scenario": "S1",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.1111111111111111,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q01",
+      "scenario": "S1",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.1111111111111111,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q01",
+      "scenario": "S1",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.1111111111111111,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q01",
+      "scenario": "S1",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.2222222222222222,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q02",
+      "scenario": "S1",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.4444444444444444,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q02",
+      "scenario": "S1",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.7777777777777778,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q02",
+      "scenario": "S1",
+      "retriever": "dense",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.1111111111111111,
+      "mrr": 0.1111111111111111
+    },
+    {
+      "qid": "Q02",
+      "scenario": "S1",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.5555555555555556,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q02",
+      "scenario": "S1",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.1111111111111111,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q02",
+      "scenario": "S1",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.2222222222222222,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q03",
+      "scenario": "S1",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 0.8888888888888888,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q03",
+      "scenario": "S1",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 0.8888888888888888,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q03",
+      "scenario": "S1",
+      "retriever": "dense",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q03",
+      "scenario": "S1",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 0.8888888888888888,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q03",
+      "scenario": "S1",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.3333333333333333,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q03",
+      "scenario": "S1",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 0.8888888888888888,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q04",
+      "scenario": "S1",
+      "retriever": "keyword",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q04",
+      "scenario": "S1",
+      "retriever": "bm25",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.1111111111111111,
+      "mrr": 0.16666666666666666
+    },
+    {
+      "qid": "Q04",
+      "scenario": "S1",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.4444444444444444,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q04",
+      "scenario": "S1",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.1111111111111111,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q04",
+      "scenario": "S1",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.1111111111111111,
+      "mrr": 0.5
+    },
+    {
+      "qid": "Q04",
+      "scenario": "S1",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.3333333333333333,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q05",
+      "scenario": "S2",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q05",
+      "scenario": "S2",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q05",
+      "scenario": "S2",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q05",
+      "scenario": "S2",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q05",
+      "scenario": "S2",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q05",
+      "scenario": "S2",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q06",
+      "scenario": "S2",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q06",
+      "scenario": "S2",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "qid": "Q06",
+      "scenario": "S2",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.6,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q06",
+      "scenario": "S2",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q06",
+      "scenario": "S2",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q06",
+      "scenario": "S2",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q07",
+      "scenario": "S2",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q07",
+      "scenario": "S2",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q07",
+      "scenario": "S2",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "qid": "Q07",
+      "scenario": "S2",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q07",
+      "scenario": "S2",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q07",
+      "scenario": "S2",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q08",
+      "scenario": "S2",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q08",
+      "scenario": "S2",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q08",
+      "scenario": "S2",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.6,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q08",
+      "scenario": "S2",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q08",
+      "scenario": "S2",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.6,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q08",
+      "scenario": "S2",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.8,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q09",
+      "scenario": "S3",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q09",
+      "scenario": "S3",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q09",
+      "scenario": "S3",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q09",
+      "scenario": "S3",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q09",
+      "scenario": "S3",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 0.25
+    },
+    {
+      "qid": "Q09",
+      "scenario": "S3",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q10",
+      "scenario": "S3",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q10",
+      "scenario": "S3",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q10",
+      "scenario": "S3",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q10",
+      "scenario": "S3",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q10",
+      "scenario": "S3",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q10",
+      "scenario": "S3",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q11",
+      "scenario": "S3",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q11",
+      "scenario": "S3",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q11",
+      "scenario": "S3",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q11",
+      "scenario": "S3",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q11",
+      "scenario": "S3",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q11",
+      "scenario": "S3",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q12",
+      "scenario": "S3",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q12",
+      "scenario": "S3",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q12",
+      "scenario": "S3",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q12",
+      "scenario": "S3",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q12",
+      "scenario": "S3",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q12",
+      "scenario": "S3",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.5,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q13",
+      "scenario": "S4",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q13",
+      "scenario": "S4",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q13",
+      "scenario": "S4",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q13",
+      "scenario": "S4",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q13",
+      "scenario": "S4",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q13",
+      "scenario": "S4",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q14",
+      "scenario": "S4",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q14",
+      "scenario": "S4",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q14",
+      "scenario": "S4",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q14",
+      "scenario": "S4",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q14",
+      "scenario": "S4",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q14",
+      "scenario": "S4",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q15",
+      "scenario": "S4",
+      "retriever": "keyword",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q15",
+      "scenario": "S4",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q15",
+      "scenario": "S4",
+      "retriever": "dense",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q15",
+      "scenario": "S4",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.4,
+      "mrr": 0.25
+    },
+    {
+      "qid": "Q15",
+      "scenario": "S4",
+      "retriever": "bm25+qe",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q15",
+      "scenario": "S4",
+      "retriever": "hybrid+qe",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q16",
+      "scenario": "S4",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q16",
+      "scenario": "S4",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 0.1,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q16",
+      "scenario": "S4",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q16",
+      "scenario": "S4",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q16",
+      "scenario": "S4",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q16",
+      "scenario": "S4",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 1.0,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q17",
+      "scenario": "S5",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q17",
+      "scenario": "S5",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q17",
+      "scenario": "S5",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q17",
+      "scenario": "S5",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q17",
+      "scenario": "S5",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q17",
+      "scenario": "S5",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q18",
+      "scenario": "S5",
+      "retriever": "keyword",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q18",
+      "scenario": "S5",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q18",
+      "scenario": "S5",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q18",
+      "scenario": "S5",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q18",
+      "scenario": "S5",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q18",
+      "scenario": "S5",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q19",
+      "scenario": "S5",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q19",
+      "scenario": "S5",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q19",
+      "scenario": "S5",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 0.5
+    },
+    {
+      "qid": "Q19",
+      "scenario": "S5",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q19",
+      "scenario": "S5",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 0.3333333333333333
+    },
+    {
+      "qid": "Q19",
+      "scenario": "S5",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q20",
+      "scenario": "S5",
+      "retriever": "keyword",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q20",
+      "scenario": "S5",
+      "retriever": "bm25",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q20",
+      "scenario": "S5",
+      "retriever": "dense",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 1.0,
+      "mrr": 0.1111111111111111
+    },
+    {
+      "qid": "Q20",
+      "scenario": "S5",
+      "retriever": "hybrid",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q20",
+      "scenario": "S5",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q20",
+      "scenario": "S5",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.2,
+      "recall@10": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q21",
+      "scenario": "S6",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q21",
+      "scenario": "S6",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q21",
+      "scenario": "S6",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q21",
+      "scenario": "S6",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q21",
+      "scenario": "S6",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q21",
+      "scenario": "S6",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q22",
+      "scenario": "S6",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q22",
+      "scenario": "S6",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q22",
+      "scenario": "S6",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q22",
+      "scenario": "S6",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q22",
+      "scenario": "S6",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q22",
+      "scenario": "S6",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q23",
+      "scenario": "S6",
+      "retriever": "keyword",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q23",
+      "scenario": "S6",
+      "retriever": "bm25",
+      "hit@5": 0.0,
+      "p@5": 0.0,
+      "recall@10": 0.0,
+      "mrr": 0.0
+    },
+    {
+      "qid": "Q23",
+      "scenario": "S6",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q23",
+      "scenario": "S6",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q23",
+      "scenario": "S6",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q23",
+      "scenario": "S6",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q24",
+      "scenario": "S6",
+      "retriever": "keyword",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q24",
+      "scenario": "S6",
+      "retriever": "bm25",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q24",
+      "scenario": "S6",
+      "retriever": "dense",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q24",
+      "scenario": "S6",
+      "retriever": "hybrid",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q24",
+      "scenario": "S6",
+      "retriever": "bm25+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    },
+    {
+      "qid": "Q24",
+      "scenario": "S6",
+      "retriever": "hybrid+qe",
+      "hit@5": 1.0,
+      "p@5": 0.4,
+      "recall@10": 0.6666666666666666,
+      "mrr": 1.0
+    }
+  ]
+}

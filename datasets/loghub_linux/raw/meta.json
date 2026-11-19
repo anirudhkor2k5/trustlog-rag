@@ -1,0 +1,7 @@
+{
+ "syslog_year": 2005,
+ "source": "LogHub Linux_2k (logpai/loghub, real /var/log/messages from host combo); year taken from ftpd lines",
+ "url": "https://github.com/logpai/loghub/tree/master/Linux",
+ "expected_countries": [],
+ "geo": "DB-IP IP-to-Country Lite (CC BY 4.0), current allocations: approximate for historical logs"
+}

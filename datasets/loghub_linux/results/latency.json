@@ -1,0 +1,37 @@
+{
+  "stages": {
+    "retriever": "hybrid",
+    "retrieve_ms": {
+      "median": 1.8398419924778864,
+      "p95": 2.347736997762695,
+      "mean": 1.948949166237273
+    },
+    "verify_ms_with_integrity": {
+      "median": 5.0877064786618575,
+      "p95": 7.0759600203018636,
+      "mean": 5.25037166597839
+    },
+    "verify_ms_without_integrity": {
+      "median": 0.10980050137732178,
+      "p95": 0.13352397945709527,
+      "mean": 0.1124743349565607
+    },
+    "total_ms_no_llm_with_integrity": {
+      "median": 20.05960699170828,
+      "p95": 22.81225600745529,
+      "mean": 20.27526361376254
+    },
+    "total_ms_no_llm_without_integrity": {
+      "median": 3.0969264917075634,
+      "p95": 5.033694993471727,
+      "mean": 3.4564643299543403
+    },
+    "llm_ms": {
+      "median": 25271.89680299489,
+      "p95": 54943.685751000885,
+      "n": 45
+    },
+    "verification_share_of_end_to_end": 0.0002011590719274276
+  },
+  "bench": []
+}

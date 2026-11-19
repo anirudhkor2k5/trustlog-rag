@@ -1,0 +1,33 @@
+# ---- Secrets: never commit ----
+.env
+.env.*
+!.env.example
+keys/
+*.hex
+*.pem
+*.key
+signing_key*
+
+# ---- Generated data (rebuilt by `setup`; includes SQLite ledgers and indexes) ----
+data/
+*.sqlite
+*.sqlite-journal
+*.db
+
+# ---- Auto-downloaded on first use (see `fetch`, `geoip`, `anchor`) ----
+datasets/_geo/
+datasets/_tsa/
+
+# ---- Build / environment / tooling ----
+.venv/
+__pycache__/
+*.pyc
+core/target/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+results/*.tmp
+
+# Symlinks into .venv (dangling on a fresh clone)
+.claude/
+.agents/
