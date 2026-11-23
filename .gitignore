@@ -31,3 +31,7 @@ results/*.tmp
 # Symlinks into .venv (dangling on a fresh clone)
 .claude/
 .agents/
+
+# ---- Presentation build tooling ----
+TrustLog_Presentation/build/node_modules/
+TrustLog_Presentation/build/.venv/
